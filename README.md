@@ -1,8 +1,8 @@
-# TieShan Kun Codex Pet
+# 铁山坤 Codex 桌宠
 
-An unofficial fan-made desktop pet for the OpenAI Codex desktop app.
+语言：中文 | [English](README.en.md)
 
-This pet is packaged in the Codex custom pet format:
+这是一个用于 OpenAI Codex 桌面版的非官方社区桌宠。桌宠名称是 `TieShan Kun`，打包格式遵循 Codex 自定义桌宠目录结构。
 
 ```text
 pets/tieshan-kun/
@@ -12,26 +12,26 @@ pets/tieshan-kun/
 
 ![TieShan Kun contact sheet](docs/contact-sheet.png)
 
-## Pet Info
+## 桌宠信息
 
-| Field | Value |
+| 字段 | 值 |
 | --- | --- |
 | Pet ID | `tieshan-kun` |
-| Display name | `TieShan Kun` |
-| Spritesheet | `1536 x 1872` WebP with alpha |
-| Cell size | `192 x 208` |
-| Grid | `8 x 9` |
-| Validation | `docs/validate.json` |
+| 显示名称 | `TieShan Kun` |
+| 图集 | 带透明通道的 `1536 x 1872` WebP |
+| 单帧尺寸 | `192 x 208` |
+| 图集网格 | `8 x 9` |
+| 校验结果 | `docs/validate.json` |
 
-## Install On Windows
+## Windows 安装
 
-From this repository root:
+克隆仓库后，在仓库根目录运行：
 
 ```powershell
 .\install.ps1
 ```
 
-Or install manually:
+也可以手动复制：
 
 ```powershell
 $petDir = Join-Path $env:USERPROFILE ".codex\pets\tieshan-kun"
@@ -40,9 +40,9 @@ Copy-Item .\pets\tieshan-kun\pet.json $petDir -Force
 Copy-Item .\pets\tieshan-kun\spritesheet.webp $petDir -Force
 ```
 
-Restart Codex, then choose the pet from `/pet` or from the Codex appearance settings.
+然后重启 Codex，在 `/pet` 或 Codex 外观设置里选择这个桌宠。
 
-## Install On macOS Or Linux
+## macOS 或 Linux 安装
 
 ```bash
 mkdir -p ~/.codex/pets/tieshan-kun
@@ -50,20 +50,24 @@ cp pets/tieshan-kun/pet.json ~/.codex/pets/tieshan-kun/
 cp pets/tieshan-kun/spritesheet.webp ~/.codex/pets/tieshan-kun/
 ```
 
-Restart Codex, then choose the pet from `/pet` or from the Codex appearance settings.
+然后重启 Codex，在 `/pet` 或 Codex 外观设置里选择这个桌宠。
 
-## Repository Contents
+## 文件说明
 
-- `pets/tieshan-kun/pet.json`: Codex pet metadata.
-- `pets/tieshan-kun/spritesheet.webp`: Final transparent animation spritesheet.
-- `docs/contact-sheet.png`: Visual QA sheet for all animation rows.
-- `docs/validate.json`: Validation output for the spritesheet.
-- `install.ps1`: Windows installer script.
+- `pets/tieshan-kun/pet.json`：Codex 桌宠元数据。
+- `pets/tieshan-kun/spritesheet.webp`：最终透明动画图集。
+- `docs/contact-sheet.png`：所有动画行的视觉检查图。
+- `docs/validate.json`：图集校验输出。
+- `install.ps1`：Windows 安装脚本。
 
-## Notes
+## 说明
 
-This is an unofficial community pet. It is not affiliated with OpenAI, Codex, Idol Producer, or any referenced public figure. Trademarks and names belong to their respective owners.
+这是一个非官方社区作品，不隶属于 OpenAI、Codex、相关节目或任何被引用的公众人物。相关名称和商标归各自权利方所有。
 
-## License
+## 致谢
 
-Released under the MIT License. See `LICENSE`.
+感谢 [LinuxDo community](https://linux.do/) 中相关讨论和反馈对 Codex 桌宠分享方式的启发。
+
+## 许可证
+
+本仓库使用 MIT License 发布，详见 `LICENSE`。
